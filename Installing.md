@@ -1,7 +1,7 @@
 # Installing
 
 1. **Get** `Rome-and-Medieval-Campaign-Editor.exe` from
-   [Releases](https://github.com/Pfadfinder-Adam/RTW-M2TW-Campaign-Editor/releases) - only from there, never a copy
+   [Releases](https://github.com/Pfadfinder-Adam/Rome-and-Medieval-Campaign-Editor/releases) - only from there, never a copy
    from another site or a chat. No install needed.
 2. **Put it into the game's folder**, next to `RomeTW.exe` / `medieval2.exe` (and REX or M2EX, if you have them).
 3. **Start it.** On the first start it shows its license; press **I accept**.

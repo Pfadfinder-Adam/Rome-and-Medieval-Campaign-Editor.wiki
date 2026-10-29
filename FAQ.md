@@ -13,7 +13,7 @@
   the mod; New faction with the same internal name brings it back.
 - **How do I go back?** **Undo this write**, or **Tools > Restore a backup**.
 - **Can I share the editor?** Please share a link to
-  [Releases](https://github.com/Pfadfinder-Adam/RTW-M2TW-Campaign-Editor/releases), not the file - see the license.
+  [Releases](https://github.com/Pfadfinder-Adam/Rome-and-Medieval-Campaign-Editor/releases), not the file - see the license.
 - **Is what I make mine?** Yes. Your mods, maps, factions and pictures belong to you; a mention of the editor is
   welcome.
 - **Not every feature has been tried in every mod yet** - reports welcome.

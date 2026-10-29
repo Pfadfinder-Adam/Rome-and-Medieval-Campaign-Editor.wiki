@@ -5,5 +5,5 @@
 - [[FAQ]]
 - [[Reporting a bug]]
 
-[Releases](https://github.com/Pfadfinder-Adam/RTW-M2TW-Campaign-Editor/releases) ·
+[Releases](https://github.com/Pfadfinder-Adam/Rome-and-Medieval-Campaign-Editor/releases) ·
 [Discord](https://discord.gg/uqA9MEn4Z)
