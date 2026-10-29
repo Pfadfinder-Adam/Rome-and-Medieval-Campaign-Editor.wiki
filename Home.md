@@ -1,4 +1,4 @@
-# RTW & M2TW Campaign Editor
+# Rome and Medieval Campaign Editor
 
 A campaign editor for **Rome: Total War** (with REX) and **Medieval II: Total War** (with M2EX). Factions, the map,
 towns, armies, characters, units, buildings, diplomacy, texts and pictures - all in one window. Every change is shown
