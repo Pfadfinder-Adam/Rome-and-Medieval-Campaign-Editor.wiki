@@ -33,5 +33,5 @@ Any mod of these games loads. Medieval II from Steam loads straight from its pac
 | **Units and buildings** | edit them, make new ones, bring them from another mod |
 | **Characters** | traits, retinue, ages, names, the family tree, portraits |
 | **Pictures** | replace or recolour a faction's pictures, make emblems and banners |
-| **Rules and scripts** | campaign settings in plain words, ready add-ons, your own scripts |
+| **Rules and scripts** | campaign settings in plain words, ready plugins, your own scripts |
 | **Safety** | your own mod folder, preview, backups, Restore, Undo / Redo, Check mod files |
