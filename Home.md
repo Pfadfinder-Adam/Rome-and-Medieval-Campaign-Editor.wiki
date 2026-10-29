@@ -4,13 +4,13 @@ A campaign editor for **Rome: Total War** (with REX) and **Medieval II: Total Wa
 towns, armies, characters, units, buildings, diplomacy, texts and pictures - all in one window. Every change is shown
 before it is written, and a backup lets you go back. Free.
 
-**Download:** [Releases](https://github.com/Pfadfinder-Adam/RTW-M2TW-Campaign-Editor/releases) - only from there ·
+**Get it:** the [Releases](https://github.com/Pfadfinder-Adam/RTW-M2TW-Campaign-Editor/releases) - only from there ·
 **▶ Videos:** [YouTube](https://www.youtube.com/channel/UC8j5rv6mTmtvRR8u7NmaCvQ) ·
 **💬 Discord:** [questions, ideas, news](https://discord.gg/uqA9MEn4Z)
 
 ## Pages
 
-- [[Installing]] - download, where to put it, Windows warnings, Linux and macOS
+- [[Installing]] - getting it, where to put it, Windows warnings, Linux and macOS
 - [[First steps]] - your first change in six steps
 - [[FAQ]] - common questions
 - [[Reporting a bug]] - something went wrong
